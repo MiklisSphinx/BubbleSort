@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        }
+        .Hero {
+            background: #000000fc;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-size: 2.5em;
+        }
+        .content {
+              width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-size: 2.5em;
+
+        }
+        @keyframes HEADERANIMATEION {
+            0% {
+                transform: translateY(0);
+        }
+        50% {
+            transform: translateY(15px);
+            color: #4973ff;
+        }
+        100%{
+            transform: translateY(0);
+        }
+    }
+        .content h1 {
+            color: white;
+            font-family:  Helvetica, sans-serif;
+            font-size: auto;
+            font-size: 100%;
+            animation: HEADERANIMATEION 3.5s infinite;
+            font-weight: bolder;
+        }
+        
+      
+        .content button {
+            font-family: Helvetica, arial;
+            margin-top: 56px;
+        padding:  20px 35px;
+        background:  rgba(255, 255, 255, 0.081);
+        border: solid 1px #ffffff;
+        border-radius: 5px;
+        color: #ffffff;
+        font-size: 23px;
+        cursor: pointer;
+        transition: 0.1s;
+         box-shadow: 0 12px 1px 0px #c3c3c3;
+         overflow: hidden;
+         border: none;
+        }
+    
+        .content button:active {
+            background: white;
+                background:  rgba(255, 255, 255, 0.081);
+           transform: translateY(15px);
+           box-shadow: 0  8px 1px 0px #f0f0f0;
+           border: none;
+           scale: 1.1;
+        }
+        .content button:hover{
+            scale: 1.1;
+             overflow: hidden;
+            /* box-shadow: 0 0 1px 1px #f0f0f0; */
+        } 
+        /* Background Animation */
+        @import url("https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap");
+section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+section .Hero {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #4973ff;
+
+  transition: 0.5s;
+}
+section .Hero span {
+  content: "";
+  position: absolute;
+  width: 325vh;
+  height: 325vh;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -75%);
+  background: #000000;
+}
+.content {
+  position: relative;
+  z-index: 1;
+  font-size: 4em;
+  letter-spacing: 2px;
+  color: #090909;
+}
+section .Hero span:nth-child(1) {
+  border-radius: 45%;
+  background: rgba(20, 20, 20, 1);
+  animation: animate 5s linear infinite;
+}
+
+section .Hero span:nth-child(2) {
+  border-radius: 40%;
+  background: rgba(20, 20, 20, 0.5);
+  animation: animate 10s linear infinite;
+}
+section .Hero span:nth-child(3) {
+  border-radius: 42.5%;
+  background: rgba(20, 20, 20, 0.5);
+  animation: animate 15s linear infinite;
+}
+@keyframes animate {
+  0% {
+    transform: translate(-50%, -75%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -75%) rotate(360deg);
+  }
+}
+.Hero2 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    background: #4973ff;
+}
+.Hero2 h2 {
+     font-size: 4em;
+     font-family: Helvetica, arial;
+}
+.Hero2 label {
+    font-size: 2em;
+    font-family: Helvetica, arial;
+    margin-top: 20px;
+  
+}
+
+.Hero2 input {
+    padding: 10px 10px;
+      margin-bottom: -30px;
+      border: none;
+      border-radius: 5px;
+}
+.Hero2 input:focus {
+    border: none;
+    outline: none;
+    color: black;
+}
+.Hero2 button {
+    padding: 10px 55px;
+     border-radius: 5px;
+   border: none;
+    margin-top: 10px; 
+    font-family: Helvetica, arial;
+     font-size: 20px;
+      cursor: pointer;
+     transition: 0.5s;
+}
+.Hero2 p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 25px;
+    font-family: Helvetica, arial;
+}
+.Hero2 button:hover{
+    scale: 1.1;
+}
+.Hero2 button:active {
+    background: #f0f0f09e;
+}
+
+.span4 {
+       background: white;
+    height: 100vh;
+    width: 100vh;
+    position: absolute;
+    bottom: -110vh;
+    left: -10px;
+     border-radius: 42.5%;
+
+  background: rgb(20, 20, 20);
+  animation: animate2 15s linear infinite;
+}
+.span3 {
+      background: white;
+    height: 100vh;
+    width: 110vh;
+    position: absolute;
+    bottom: -110vh;
+    left: -10px;
+     border-radius: 42.5%;
+  background: rgba(20, 20, 20, 0.34);
+  animation: animate2 10s linear infinite; 
+}
+@keyframes animate2 {
+  0% {
+    transform: translate(-50%, -75%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -75%) rotate(360deg);
+  }
+}
+ @media (max-width: 414px) {
+  .content h1 {
+            font-size: 25px;
+            
+        }
+        .Hero2 h2 {
+     font-size: 2em;
+     font-family: Helvetica, arial;
+     text-align: center;
+}
+.span3 {
+    height: 52vh;
+    width: 52vh;
+       bottom: -50vh;
+    left: -12ch;
+}
+.span4 {
+    height: 50vh;
+    width: 50vh;
+       bottom: -50vh;
+    left: -12ch;
+}
+ }
+    </style>
+</head>
+<body>
+ 
+
+           <section>
+  <div class="Hero">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="content">
+      <h1>Welcome to Bubble Sort</h1>
+
+           <button title="Click Me" onclick="scrollDown()">Get Ready</button>
+           <script>function scrollDown() {
+  document.getElementById("section2").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+  </div>
+</section>
+
+
+<section class="Hero2" id="section2">
+    <h2>Sort Four Numbers (Ascending)</h2>
+
+      <p id="result"></p>
+
+  <label>Number 1</label>
+  <input type="number" id="num1"><br><br>
+
+  <label>Number 2</label>
+  <input type="number" id="num2"><br><br>
+
+  <label>Number 3</label>
+  <input type="number" id="num3"><br><br>
+
+  <label>Number 4</label>
+  <input type="number" id="num4"><br><br>
+
+  <button  onclick="sortNumbers()">Sort</button>
+
+
+
+
+
+  <span class="span4"></span>
+  <span class="span3"></span>
+  
+</section>
+
+</div>
+    
+<script src="Project.js"></script>
+</body>
+</html>
